@@ -1,0 +1,30 @@
+class sessiya:
+    def __init__(self, semestr, zachet, ekzamen):
+        self.semestr = semestr
+        self.zachet = zachet
+        self.ekzamen = ekzamen
+    
+    
+    def __str__(self):
+        return (f"Сессия(семестр={self.semestr}, "
+                f"зачёты={self.zachet}, экзамены={self.ekzamen})")
+
+if __name__ == "__main__":
+    session1 = sessiya(semestr=3, zachet=3, ekzamen=2)
+    session2 = sessiya(semestr=5, zachet=4, ekzamen=3)
+
+    print("Экземпляры класса sessiya:")
+    print(session1)
+    print(session2)
+
+    print("\nЧтение полей:")
+    print(f"Семестр 1-й сессии: {session1.semestr}")
+    print(f"Зачёты 2-й сессии: {session2.zachet}")
+    print(f"Экзамены 1-й сессии: {session1.ekzamen}")
+
+    print("\nИзменение полей:")
+    session1.zachet = 4
+    session2.ekzamen = 4
+    print(session1)
+    print(session2)
+#Вариант 7
